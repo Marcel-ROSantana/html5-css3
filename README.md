@@ -37,3 +37,5 @@ Objetivo: fixar os conhecimentos de **HTML5** e **CSS3**, praticando com exemplo
 <a href="https://marcel-rosantana.github.io/projeto-social/" target="_blank">Projeto Social</a>
 
 <a href="https://marcel-rosantana.github.io/projeto-login/" target="_blank">Projeto Login</a>
+
+<a href="https://marcel-rosantana.github.io/projeto-portfolio/" target="_blank">Projeto Portfolio</a>
